@@ -235,3 +235,18 @@ CREATE INDEX idx_parent_doc_id ON parent_documents (doc_id);
 -- CREATE INDEX ON child_chunks
 -- USING ivfflat (embedding vector_cosine_ops)
 -- WITH (lists = 100);
+
+-- Keyword search on child chunks
+ALTER TABLE child_chunks
+ADD COLUMN IF NOT EXISTS tsv tsvector
+GENERATED ALWAYS AS (to_tsvector('english', content)) STORED;
+CREATE INDEX IF NOT EXISTS child_chunks_tsv_idx ON child_chunks USING gin (tsv);
+ 
+-- Supersede-don't-delete versioning
+ALTER TABLE parent_documents ADD COLUMN IF NOT EXISTS is_current boolean NOT NULL DEFAULT true;
+ALTER TABLE child_chunks ADD COLUMN IF NOT EXISTS is_current boolean NOT NULL DEFAULT true;
+CREATE INDEX IF NOT EXISTS child_chunks_current_idx ON child_chunks (is_current);
+ 
+-- Vector index (skip if you already have one)
+CREATE INDEX IF NOT EXISTS child_chunks_embedding_idx
+ON child_chunks USING hnsw (embedding vector_cosine_ops);
