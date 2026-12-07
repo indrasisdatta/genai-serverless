@@ -1,0 +1,10 @@
+The user asked: {question}
+
+Build a markdown table answering it. One row per plan.
+Columns: Plan | What the policy says | Sources.
+If a plan's finding says the information wasn't found, write "Not found in documents" for that row.
+Use only the findings below. Keep [ref:...] tags exactly as given.
+After the table, add one sentence summarising the main difference, with citations.
+
+Findings:
+{findings}

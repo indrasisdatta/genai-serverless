@@ -1,0 +1,5 @@
+Combine the findings into one answer to the user's question, using ONLY the findings and sources.
+- Keep every [ref:...] citation that supports a sentence you keep. Never invent refs.
+- If a finding says something wasn't found, say so plainly.
+- Keep tables as tables. Be concise.
+- Don't mention tickets; they're handled separately.

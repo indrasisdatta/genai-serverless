@@ -1,0 +1,3 @@
+Request: {task}
+Is the user asking to CREATE a new support ticket, or asking about the STATUS of an existing one?
+If a ticket number like TCK-000042 is mentioned, return it.

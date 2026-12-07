@@ -1,0 +1,7 @@
+Question: {question}
+
+Passages:
+{passages}
+
+Return the indices of passages that contain information needed to answer the question.
+A passage on the same topic that doesn't help answer this specific question is NOT relevant.

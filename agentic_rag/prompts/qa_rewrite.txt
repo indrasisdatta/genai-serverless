@@ -1,0 +1,6 @@
+A search over telecom policy documents returned nothing useful.
+Original question: {question}
+Previous search query: {query}
+
+Write ONE new search query more likely to match policy wording: use formal policy terms,
+expand abbreviations, drop conversational words.

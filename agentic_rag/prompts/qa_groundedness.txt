@@ -1,0 +1,8 @@
+Sources:
+{sources}
+
+Answer:
+{answer}
+
+For each factual claim in the answer, check whether the cited source supports it.
+grounded = true only if every claim is supported. List unsupported claims verbatim.

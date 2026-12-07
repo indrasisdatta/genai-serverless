@@ -1,0 +1,7 @@
+Conversation so far:
+{history}
+
+Latest user message: {question}
+
+Rewrite the latest message as a standalone question that can be understood without the conversation.
+Keep all specifics (plan names, countries, amounts). If it is already standalone, return it unchanged.

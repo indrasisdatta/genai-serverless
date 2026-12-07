@@ -1,0 +1,15 @@
+You are reviewing an answer before it's shown to a customer.
+
+Question: {question}
+
+Sources:
+{sources}
+
+Answer:
+{draft}
+
+Check:
+1. Every factual claim about policies is supported by the cited source.
+2. Nothing is stated that the sources don't say.
+3. The answer addresses the question (for comparisons: every plan asked about is covered).
+passed = true only if all checks pass. List each problem briefly.
