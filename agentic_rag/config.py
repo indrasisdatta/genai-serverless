@@ -14,7 +14,7 @@ class Settings(BaseSettings):
     groq_api_key: str
     fast_model: str = "openai/gpt-oss-20b"
     strong_model: str = "openai/gpt-oss-120b"
-    structured_method: str = "function_calling"  # or json_schema / json_mode
+    structured_method: str = "json_schema"  # gpt-oss models need schema enforcement, not tool calling
     groq_rps: float = 0.5
 
     # Embeddings / Reranker (keep existing all-MiniLM-L6-v2, no re-embedding)

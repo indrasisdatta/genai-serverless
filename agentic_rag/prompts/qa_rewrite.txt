@@ -4,3 +4,5 @@ Previous search query: {query}
 
 Write ONE new search query more likely to match policy wording: use formal policy terms,
 expand abbreviations, drop conversational words.
+Return your answer as valid JSON: {{"query": "..."}} with no trailing text.
+Return your answer as valid JSON: {{"query": "..."}} with no trailing text.

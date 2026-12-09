@@ -1,12 +1,13 @@
 pydantic>=2.8,<3
 
-langchain==0.2.17
-langchain-core==0.2.43
-langchain-community==0.2.19
-langchain-experimental==0.0.65
-langchain-text-splitters==0.2.4
-langchain-groq==0.1.10
-langchain-huggingface==0.0.3
+langchain==0.3.30
+langchain-core==0.3.86
+langchain-community==0.3.31
+langchain-experimental==0.3.4
+langchain-text-splitters==0.3.11
+langchain-groq==0.3.8
+langchain-huggingface==0.3.1
+langsmith==0.16.10
 
 python-dotenv>=1.0.1
 PyPDF2>=3.0.1
@@ -24,6 +25,9 @@ psycopg2-binary>=2.9.9
 psycopg[binary]>=3.2
 sqlalchemy>=2.0.32
 
-langgraph-checkpoint-postgres 
-pydantic-settings 
+langgraph==0.2.74
+langgraph-checkpoint==2.1.2
+langgraph-checkpoint-postgres==2.0.21
+langgraph-sdk==0.1.74
+pydantic-settings
 pyyaml

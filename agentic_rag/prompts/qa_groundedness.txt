@@ -6,3 +6,5 @@ Answer:
 
 For each factual claim in the answer, check whether the cited source supports it.
 grounded = true only if every claim is supported. List unsupported claims verbatim.
+Return your answer as valid JSON: {{"grounded": true/false, "unsupported_claims": ["claim1", ...]}} with no trailing text.
+Return your answer as valid JSON: {{"grounded": true/false, "unsupported_claims": ["claim1", ...]}} with no trailing text.
