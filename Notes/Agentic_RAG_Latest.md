@@ -1561,5 +1561,11 @@ media_type="text/event-stream")
 ```
  
 On resume, LangGraph re-runs the interrupted node from its start, so code before `interrupt()` must have no side effects. The same mechanism powers the ticket approval flow later.
- 
-Claude finished the response
+
+
+### Testing Prompts 
+
+- What is roaming?
+- How can I prevent unintended charges? 
+
+
